@@ -1,0 +1,742 @@
+<html lang="en" class="scroll-smooth"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INMC - Integrative Natural Medical Center | Dr. Amaliya Santiago, ND</title>
+<meta name="description" content="Integrative Natural Medical Center in Pasadena, CA. Dr. Amaliya Santiago combines naturopathic and allopathic protocols for root-cause healing. EBOO, IV Therapy, Ozone, Exosomes, PEMF and more.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<!-- GSAP & ScrollTrigger -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet">
+<style>
+/* Custom Font Settings */
+body {
+font-family: 'Inter', sans-serif;
+background-color: #F3F1EB; /* Warm Bone Color */
+color: #1A2E22; /* Dark Forest Green */
+overflow-x: hidden;
+}
+h1, h2, h3, h4, h5, h6, .serif-font {
+font-family: 'Newsreader', serif;
+}
+.hide-scrollbar::-webkit-scrollbar {
+display: none;
+}
+.hide-scrollbar {
+-ms-overflow-style: none;
+scrollbar-width: none;
+}
+/* Animation Utilities */
+.word-wrapper {
+display: inline-block;
+overflow: hidden;
+vertical-align: top;
+margin-right: 0.25em;
+padding-bottom: 0.1em; /* Prevent descender clipping */
+}
+.word {
+display: inline-block;
+transform: translateY(110%); /* Start hidden below */
+}
+</style></head>
+<body class="antialiased selection:bg-[#1A2E22] selection:text-[#F3F1EB]">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-[#F3F1EB]/80 backdrop-blur-md border-b border-[#1A2E22]/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Left: Links -->
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-[#1A2E22]/70">
+                    <a href="#philosophy" class="hover:text-[#1A2E22] transition-colors">Philosophy</a>
+                    <a href="#services" class="hover:text-[#1A2E22] transition-colors">Services</a>
+                    <a href="#testimonials" class="hover:text-[#1A2E22] transition-colors">Testimonials</a>
+                </div>
+
+                <!-- Center: Logo -->
+                <div class="flex items-center gap-2 absolute left-1/2 transform -translate-x-1/2">
+                    <iconify-icon icon="solar:health-bold-duotone" width="24" class="text-[#1A2E22]"></iconify-icon>
+                    <span class="text-xl font-medium tracking-tighter uppercase">INMC</span>
+                </div>
+
+                <!-- Right: Actions -->
+                <div class="flex items-center space-x-6">
+                    <a href="tel:6267147400" class="text-sm font-medium hidden md:block">(626) 714-7400</a>
+                    <a href="tel:6267147400" class="bg-[#1A2E22] text-[#F3F1EB] px-5 py-2 rounded-full text-xs font-medium tracking-wide hover:bg-opacity-90 transition-all flex items-center gap-2 group">
+                        Schedule Consultation
+                        <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-0.5 transition-transform"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="pt-32 pb-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+
+        <!-- Social Proof/Trust -->
+        <div class="flex flex-col md:flex-row justify-center items-center gap-4 mb-8 opacity-0 animate-fade-in" style="animation-fill-mode: forwards;">
+            <div class="flex items-center gap-1 text-[#1A2E22]">
+                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                <iconify-icon icon="solar:star-bold"></iconify-icon>
+            </div>
+            <span class="text-xs font-medium tracking-wide uppercase text-[#1A2E22]/60">5.0 Google Rating &mdash; Trusted by Pasadena Families</span>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="flex flex-wrap gap-6 md:gap-10 opacity-50 mb-12 justify-center px-4 items-center">
+            <div class="flex items-center gap-2 text-[#1A2E22]">
+                <iconify-icon icon="solar:diploma-verified-bold-duotone" width="28"></iconify-icon>
+                <span class="text-xs font-medium">Bastyr University</span>
+            </div>
+            <div class="flex items-center gap-2 text-[#1A2E22]">
+                <iconify-icon icon="solar:shield-check-bold-duotone" width="28"></iconify-icon>
+                <span class="text-xs font-medium">Board Certified ND</span>
+            </div>
+            <div class="flex items-center gap-2 text-[#1A2E22]">
+                <iconify-icon icon="solar:medal-ribbons-star-bold-duotone" width="28"></iconify-icon>
+                <span class="text-xs font-medium">10+ Years Experience</span>
+            </div>
+            <div class="flex items-center gap-2 text-[#1A2E22]">
+                <iconify-icon icon="solar:heart-pulse-bold-duotone" width="28"></iconify-icon>
+                <span class="text-xs font-medium">Germany-Trained</span>
+            </div>
+        </div>
+
+        <!-- Headline -->
+        <div class="text-center max-w-4xl mx-auto mb-16">
+            <h1 class="reveal-text text-5xl md:text-7xl serif-font leading-[1.1] font-light tracking-tight mb-6">
+                Naturopathic Medicine Engineered for Root-Cause Healing
+            </h1>
+            <p class="text-lg text-[#1A2E22]/70 max-w-xl mx-auto leading-relaxed reveal-para delay-300">
+                Dr. Amaliya Santiago combines allopathic and naturopathic protocols to restore your body's innate ability to heal.
+                <span class="md:block">Pasadena's trusted integrative medical center.</span>
+            </p>
+            <div class="mt-8 opacity-0" id="hero-cta">
+                <a href="tel:6267147400" class="inline-block bg-[#1A2E22] text-[#F3F1EB] px-8 py-3 rounded-full text-sm font-medium hover:scale-105 transition-transform duration-300 shadow-xl shadow-[#1A2E22]/10">
+                    Schedule Free Consultation
+                </a>
+            </div>
+        </div>
+
+        <!-- Bento Grid Images -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 h-auto md:h-[500px]">
+            <!-- Left Image (Parallax) -->
+            <div class="md:col-span-4 rounded-2xl overflow-hidden relative group h-[300px] md:h-full parallax-wrapper">
+                <img src="images/hero-left.jpg" class="w-full h-[120%] object-cover parallax-img" alt="Naturopathic medicine preparations and botanicals">
+                <div class="absolute bottom-4 left-4 text-white z-10">
+                    <p class="text-xs font-medium bg-black/20 backdrop-blur-md px-3 py-1 rounded-full border border-white/10 inline-flex items-center gap-1">
+                        <iconify-icon icon="solar:leaf-bold-duotone"></iconify-icon> Evidence-based naturopathy
+                    </p>
+                </div>
+            </div>
+
+            <!-- Middle Card -->
+            <div class="md:col-span-4 bg-white rounded-2xl p-6 flex flex-col justify-between shadow-sm border border-[#1A2E22]/5">
+                <div class="">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-12 h-12 rounded-full bg-[#F3F1EB] flex items-center justify-center overflow-hidden">
+                             <img src="images/doctor.jpg" class="w-10 h-10 rounded-full object-cover" alt="Dr. Amaliya Santiago">
+                        </div>
+                        <iconify-icon icon="solar:health-bold-duotone" class="text-[#1A2E22]/20 text-2xl"></iconify-icon>
+                    </div>
+                    <h3 class="serif-font text-2xl mb-1">Dr. Amaliya Santiago, ND</h3>
+                    <p class="text-xs text-[#1A2E22]/60">Integrative naturopathic physician specializing in root-cause healing.</p>
+                </div>
+
+                <div class="space-y-3 mt-8">
+                    <div class="flex justify-between text-xs border-b border-gray-100 pb-2">
+                        <span class="text-gray-500">Treatments Offered</span>
+                        <span class="font-medium">11 Modalities</span>
+                    </div>
+                    <div class="flex justify-between text-xs border-b border-gray-100 pb-2">
+                        <span class="text-gray-500">IV Formulations</span>
+                        <span class="font-medium">16+ Custom</span>
+                    </div>
+                    <div class="flex justify-between text-xs">
+                        <span class="text-gray-500">Practice Founded</span>
+                        <span class="font-medium">Bastyr 2015</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Image (Parallax) -->
+            <div class="md:col-span-4 rounded-2xl overflow-hidden relative group h-[300px] md:h-full parallax-wrapper">
+                <img src="images/hero-right.jpg" class="w-full h-[120%] object-cover parallax-img" alt="Modern wellness treatment room">
+                 <div class="absolute bottom-4 left-4 text-white max-w-[80%] z-10">
+                    <p class="serif-font text-xl leading-tight">Where allopathic precision meets naturopathic healing.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Quote Section / Philosophy -->
+    <section id="philosophy" class="py-24 px-4 bg-white border-y border-[#1A2E22]/5">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="reveal-text serif-font text-3xl md:text-5xl leading-tight font-light text-[#1A2E22] tracking-tight">
+                "Your body has an innate ability to heal. My role is to remove the obstacles and provide the conditions for that healing to happen."
+            </h2>
+            <p class="mt-8 text-sm text-[#1A2E22]/50 uppercase tracking-widest">Dr. Amaliya Santiago, ND</p>
+        </div>
+    </section>
+
+    <!-- Services Slider -->
+    <section id="services" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="flex items-end justify-between mb-10">
+            <div>
+                <h3 class="serif-font text-3xl mb-2 reveal-text">Treatment Modalities</h3>
+                <p class="text-sm text-[#1A2E22]/60">11 integrative therapies under one roof.</p>
+            </div>
+            <div class="flex gap-2">
+                <button onclick="document.getElementById('services-scroll').scrollBy({left:-300,behavior:'smooth'})" class="w-10 h-10 rounded-full border border-[#1A2E22]/10 flex items-center justify-center hover:bg-[#1A2E22] hover:text-white transition-colors">
+                    <iconify-icon icon="solar:arrow-left-linear"></iconify-icon>
+                </button>
+                <button onclick="document.getElementById('services-scroll').scrollBy({left:300,behavior:'smooth'})" class="w-10 h-10 rounded-full border border-[#1A2E22]/10 flex items-center justify-center hover:bg-[#1A2E22] hover:text-white transition-colors">
+                    <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+                </button>
+            </div>
+        </div>
+
+        <div id="services-scroll" class="flex gap-6 overflow-x-auto hide-scrollbar pb-10">
+            <!-- EBOO Ozone Therapy -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center p-4 group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <img src="images/treatment-eboo.jpg" class="w-full h-full object-cover rounded-xl group-hover:scale-110 transition-transform duration-500" alt="EBOO Ozone Therapy">
+                    <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white text-xs font-medium bg-white/20 backdrop-blur px-3 py-1 rounded-full">Blood Oxygenation</span>
+                    </div>
+                </div>
+                <h4 class="font-medium">EBOO Ozone Therapy</h4>
+                <p class="text-xs text-[#1A2E22]/50">45min-1hr sessions</p>
+            </div>
+
+            <!-- Exosomes & PRP (Active/Featured Style) -->
+            <div class="min-w-[280px] cursor-pointer">
+                <div class="w-full aspect-square bg-[#1A2E22] rounded-2xl mb-4 flex items-center justify-center p-4 shadow-2xl relative overflow-hidden">
+                    <img src="images/treatment-iv.jpg" class="w-full h-full object-cover rounded-xl opacity-80" alt="Exosomes & PRP">
+                    <div class="absolute bottom-4 left-4 right-4 bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10">
+                         <p class="text-white text-xs leading-relaxed">
+                            <span class="font-semibold block mb-1">Regenerative Medicine</span>
+                            Advanced exosome and PRP protocols for tissue regeneration and anti-aging.
+                        </p>
+                    </div>
+                </div>
+                <h4 class="font-medium">Exosomes & PRP</h4>
+                <p class="text-xs text-[#1A2E22]/50">Starting at $3,800+</p>
+            </div>
+
+            <!-- Hormones & Anti-Aging -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#F3F1EB] to-[#e8e4d9] rounded-xl flex items-center justify-center">
+                        <iconify-icon icon="solar:dna-bold-duotone" width="64" class="text-[#1A2E22]/30 group-hover:text-[#1A2E22]/50 transition-colors"></iconify-icon>
+                    </div>
+                    <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white text-xs font-medium bg-white/20 backdrop-blur px-3 py-1 rounded-full">BHRT Protocols</span>
+                    </div>
+                </div>
+                <h4 class="font-medium">Hormones & Anti-Aging</h4>
+                <p class="text-xs text-[#1A2E22]/50">Bioidentical hormones</p>
+            </div>
+
+            <!-- Hyperthermia Ozone Sauna -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#F3F1EB] to-[#e8e4d9] rounded-xl flex items-center justify-center">
+                        <iconify-icon icon="solar:fire-bold-duotone" width="64" class="text-[#1A2E22]/30 group-hover:text-[#1A2E22]/50 transition-colors"></iconify-icon>
+                    </div>
+                    <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white text-xs font-medium bg-white/20 backdrop-blur px-3 py-1 rounded-full">Whole-Body Detox</span>
+                    </div>
+                </div>
+                <h4 class="font-medium">Hyperthermia Ozone Sauna</h4>
+                <p class="text-xs text-[#1A2E22]/50">Detoxification therapy</p>
+            </div>
+
+            <!-- IV Nutrition Therapy -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#F3F1EB] to-[#e8e4d9] rounded-xl flex items-center justify-center">
+                        <iconify-icon icon="solar:dropper-2-bold-duotone" width="64" class="text-[#1A2E22]/30 group-hover:text-[#1A2E22]/50 transition-colors"></iconify-icon>
+                    </div>
+                    <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white text-xs font-medium bg-white/20 backdrop-blur px-3 py-1 rounded-full">16+ Formulations</span>
+                    </div>
+                </div>
+                <h4 class="font-medium">IV Nutrition Therapy</h4>
+                <p class="text-xs text-[#1A2E22]/50">Myers, NAD+, HDIVC, Chelation</p>
+            </div>
+
+            <!-- Natural Oncology -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#F3F1EB] to-[#e8e4d9] rounded-xl flex items-center justify-center">
+                        <iconify-icon icon="solar:shield-plus-bold-duotone" width="64" class="text-[#1A2E22]/30 group-hover:text-[#1A2E22]/50 transition-colors"></iconify-icon>
+                    </div>
+                    <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white text-xs font-medium bg-white/20 backdrop-blur px-3 py-1 rounded-full">Complementary Care</span>
+                    </div>
+                </div>
+                <h4 class="font-medium">Natural Oncology</h4>
+                <p class="text-xs text-[#1A2E22]/50">Alongside conventional treatment</p>
+            </div>
+
+            <!-- Ozone High Dose -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#F3F1EB] to-[#e8e4d9] rounded-xl flex items-center justify-center">
+                        <iconify-icon icon="solar:cloud-bolt-bold-duotone" width="64" class="text-[#1A2E22]/30 group-hover:text-[#1A2E22]/50 transition-colors"></iconify-icon>
+                    </div>
+                </div>
+                <h4 class="font-medium">Ozone High Dose</h4>
+                <p class="text-xs text-[#1A2E22]/50">Systemic ozone protocols</p>
+            </div>
+
+            <!-- Plexr Plasma -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#F3F1EB] to-[#e8e4d9] rounded-xl flex items-center justify-center">
+                        <iconify-icon icon="solar:magic-stick-3-bold-duotone" width="64" class="text-[#1A2E22]/30 group-hover:text-[#1A2E22]/50 transition-colors"></iconify-icon>
+                    </div>
+                </div>
+                <h4 class="font-medium">Plexr Plasma</h4>
+                <p class="text-xs text-[#1A2E22]/50">Non-surgical tightening</p>
+            </div>
+
+            <!-- Prolozone -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#F3F1EB] to-[#e8e4d9] rounded-xl flex items-center justify-center">
+                        <iconify-icon icon="solar:bone-bold-duotone" width="64" class="text-[#1A2E22]/30 group-hover:text-[#1A2E22]/50 transition-colors"></iconify-icon>
+                    </div>
+                </div>
+                <h4 class="font-medium">Prolozone Therapy</h4>
+                <p class="text-xs text-[#1A2E22]/50">Joint & pain regeneration</p>
+            </div>
+
+            <!-- PEMF -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center p-4 group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <img src="images/treatment-light.jpg" class="w-full h-full object-cover rounded-xl group-hover:scale-110 transition-transform duration-500" alt="PEMF Therapy">
+                    <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white text-xs font-medium bg-white/20 backdrop-blur px-3 py-1 rounded-full">Electromagnetic Healing</span>
+                    </div>
+                </div>
+                <h4 class="font-medium">PEMF Therapy</h4>
+                <p class="text-xs text-[#1A2E22]/50">Pulsed electromagnetic field</p>
+            </div>
+
+            <!-- RoXiva Light -->
+            <div class="min-w-[200px] group cursor-pointer">
+                <div class="w-full aspect-square bg-white rounded-2xl mb-4 flex items-center justify-center group-hover:shadow-xl transition-all border border-[#1A2E22]/5 relative overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#F3F1EB] to-[#e8e4d9] rounded-xl flex items-center justify-center">
+                        <iconify-icon icon="solar:lightbulb-bolt-bold-duotone" width="64" class="text-[#1A2E22]/30 group-hover:text-[#1A2E22]/50 transition-colors"></iconify-icon>
+                    </div>
+                    <div class="absolute inset-0 bg-black/60 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white text-xs font-medium bg-white/20 backdrop-blur px-3 py-1 rounded-full">Brainwave Optimization</span>
+                    </div>
+                </div>
+                <h4 class="font-medium">RoXiva Light Therapy</h4>
+                <p class="text-xs text-[#1A2E22]/50">Audio-visual entrainment</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Feature Section -->
+    <section class="relative h-[600px] md:h-[800px] w-full overflow-hidden parallax-wrapper">
+        <img src="images/doctor.jpg" class="absolute inset-0 w-full h-[120%] object-cover parallax-img" alt="Dr. Amaliya Santiago">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#1A2E22] via-[#1A2E22]/40 to-transparent opacity-90 z-0"></div>
+
+        <div class="relative z-10 h-full flex flex-col items-center justify-center px-4">
+            <h2 class="reveal-text text-white serif-font text-4xl md:text-6xl mb-12 text-center">Your healing journey <br> starts with understanding.</h2>
+
+            <!-- Glass Card UI -->
+            <div class="w-full max-w-md bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-6 md:p-8 shadow-2xl transform translate-y-12 opacity-0 fade-up-element">
+                <div class="flex justify-between items-center mb-6">
+                    <div class="text-white/80 text-xs uppercase tracking-wider">About Dr. Santiago</div>
+                    <iconify-icon icon="solar:stethoscope-bold-duotone" class="text-white"></iconify-icon>
+                </div>
+
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-white text-sm mb-2">
+                            <span>Education</span>
+                            <span class="text-green-300">Bastyr University, ND</span>
+                        </div>
+                        <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-green-200 to-green-400 w-[100%]"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-white text-sm mb-2">
+                            <span>Patient Satisfaction</span>
+                            <span>5.0 / 5.0</span>
+                        </div>
+                        <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-green-200 to-green-400 w-[100%]"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 pt-6 border-t border-white/10 flex items-center justify-between">
+                    <div class="text-white/60 text-xs max-w-[60%]">
+                        Motivated by her children's autoimmune conditions to pioneer integrative protocols.
+                    </div>
+                    <div class="text-right">
+                        <div class="text-white text-2xl font-serif">10+</div>
+                        <div class="text-white/60 text-[10px]">Years of practice</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section (replacing Menu) -->
+    <section class="py-24 max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 border-b border-[#1A2E22]/10 pb-6">
+            <h2 class="reveal-text serif-font text-4xl md:text-5xl">Our Approach</h2>
+            <div class="flex space-x-6 text-sm font-medium mt-6 md:mt-0 overflow-x-auto w-full md:w-auto pb-2 md:pb-0 hide-scrollbar">
+                <button class="text-[#1A2E22] border-b-2 border-[#1A2E22] pb-1 whitespace-nowrap">Root-Cause</button>
+                <button class="text-[#1A2E22]/40 pb-1 whitespace-nowrap">Integrative</button>
+                <button class="text-[#1A2E22]/40 pb-1 whitespace-nowrap">Regenerative</button>
+                <button class="text-[#1A2E22]/40 pb-1 whitespace-nowrap">Preventive</button>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-16">
+            <!-- List -->
+            <div class="space-y-0">
+                <!-- Item 1 -->
+                <div class="group py-8 border-b border-[#1A2E22]/10 cursor-pointer">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="inline-block px-2 py-0.5 rounded border border-[#1A2E22]/20 text-[10px] uppercase tracking-wider mb-2">Diagnostic</span>
+                    </div>
+                    <h3 class="serif-font text-3xl group-hover:text-[#1A2E22]/70 transition-colors">Comprehensive Assessment</h3>
+                    <p class="text-sm text-[#1A2E22]/60 mt-2">Full-spectrum lab work, health history review, and functional testing to identify the root cause of your condition.</p>
+                    <div class="mt-4 flex gap-4 text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0">
+                        <span>60-90 min</span>
+                        <span>&bull;</span>
+                        <span>New patients</span>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="group py-8 border-b border-[#1A2E22]/10 cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                    <h3 class="serif-font text-3xl">Personalized Protocol</h3>
+                    <p class="text-sm text-[#1A2E22]/60 mt-2">Custom treatment plan combining naturopathic therapies, IV nutrition, and regenerative medicine tailored to your biology.</p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="group py-8 border-b border-[#1A2E22]/10 cursor-pointer opacity-50 hover:opacity-100 transition-opacity">
+                    <h3 class="serif-font text-3xl">Ongoing Optimization</h3>
+                    <p class="text-sm text-[#1A2E22]/60 mt-2">Regular follow-ups, lab monitoring, and protocol adjustments to track your progress and refine your path to wellness.</p>
+                </div>
+            </div>
+
+            <!-- Images (Parallax Wrapper) -->
+            <div class="hidden md:grid grid-cols-2 gap-4">
+                <div class="parallax-wrapper rounded-2xl overflow-hidden h-64">
+                    <img src="images/treatment-iv.jpg" class="w-full h-[120%] object-cover parallax-img" alt="IV Therapy Treatment">
+                </div>
+                <div class="parallax-wrapper rounded-2xl overflow-hidden h-64 mt-12">
+                    <img src="images/treatment-eboo.jpg" class="w-full h-[120%] object-cover parallax-img" alt="EBOO Treatment">
+                </div>
+            </div>
+        </div>
+
+        <!-- Treatment Tags -->
+        <div class="mt-12 flex flex-wrap gap-3">
+             <span class="px-4 py-2 rounded-full border border-[#1A2E22]/20 text-xs font-medium hover:bg-[#1A2E22] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+                <iconify-icon icon="solar:check-circle-bold" class="text-green-600"></iconify-icon> Ozone Therapy
+            </span>
+            <span class="px-4 py-2 rounded-full border border-[#1A2E22]/20 text-xs font-medium hover:bg-[#1A2E22] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+                <iconify-icon icon="solar:check-circle-bold" class="text-green-600"></iconify-icon> IV Nutrition
+            </span>
+             <span class="px-4 py-2 rounded-full border border-[#1A2E22]/20 text-xs font-medium hover:bg-[#1A2E22] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+                <iconify-icon icon="solar:check-circle-bold" class="text-green-600"></iconify-icon> Regenerative Medicine
+            </span>
+             <span class="px-4 py-2 rounded-full border border-[#1A2E22]/20 text-xs font-medium hover:bg-[#1A2E22] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+                <iconify-icon icon="solar:check-circle-bold" class="text-green-600"></iconify-icon> Hormone Optimization
+            </span>
+             <span class="px-4 py-2 rounded-full border border-[#1A2E22]/20 text-xs font-medium hover:bg-[#1A2E22] hover:text-white transition-colors cursor-pointer flex items-center gap-2">
+                <iconify-icon icon="solar:check-circle-bold" class="text-green-600"></iconify-icon> Natural Oncology
+            </span>
+        </div>
+    </section>
+
+    <!-- CTA Section (replacing Pricing) -->
+    <section class="text-[#F3F1EB] bg-[#1A2E22] pt-24 pb-24">
+        <div class="max-w-7xl mx-auto px-4 md:grid md:grid-cols-2 gap-16 items-center">
+
+            <div class="mb-12 md:mb-0">
+                <h2 class="reveal-text serif-font text-4xl md:text-5xl mb-6 text-white">Begin your path to root-cause healing.</h2>
+                <p class="text-white/60 text-lg mb-8 max-w-md">Dr. Santiago takes the time to listen, investigate, and build a protocol designed specifically for your body. No cookie-cutter plans. No band-aid solutions.</p>
+
+                <div class="grid grid-cols-3 gap-4 mt-12">
+                     <img src="images/treatment-eboo.jpg" class="h-24 w-full object-cover rounded-lg opacity-60 hover:opacity-100 transition-opacity" alt="EBOO Treatment">
+                     <img src="images/treatment-iv.jpg" class="h-24 w-full object-cover rounded-lg opacity-60 hover:opacity-100 transition-opacity" alt="IV Therapy">
+                     <img src="images/treatment-light.jpg" class="h-24 w-full object-cover rounded-lg opacity-60 hover:opacity-100 transition-opacity" alt="Light Therapy">
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="absolute -top-10 -right-10 text-[10rem] font-serif text-white/5 select-none pointer-events-none">01</div>
+
+                <!-- Consultation Card -->
+                <div class="bg-[#F3F1EB] text-[#1A2E22] rounded-3xl p-8 max-w-sm mx-auto shadow-2xl relative z-10 transform hover:-translate-y-2 transition-transform duration-300">
+                    <div class="flex justify-between items-start mb-6">
+                        <div class="w-10 h-10 rounded-full bg-[#1A2E22] text-white flex items-center justify-center">
+                            <iconify-icon icon="solar:phone-calling-bold-duotone"></iconify-icon>
+                        </div>
+                        <div class="px-3 py-1 bg-stone-200 rounded-full text-[10px] font-bold uppercase tracking-wide">Free Consultation</div>
+                    </div>
+
+                    <h3 class="text-xl font-semibold mb-2">Schedule Your Visit</h3>
+                    <p class="text-xs text-[#1A2E22]/60 mb-6">Meet with Dr. Santiago to discuss your health goals and explore which integrative treatments are right for you.</p>
+
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-3 text-sm">
+                            <iconify-icon icon="solar:check-read-linear" class="mt-0.5 text-green-700"></iconify-icon>
+                            <span>Comprehensive health history review</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm">
+                            <iconify-icon icon="solar:check-read-linear" class="mt-0.5 text-green-700"></iconify-icon>
+                            <span>Personalized treatment recommendations</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm">
+                            <iconify-icon icon="solar:check-read-linear" class="mt-0.5 text-green-700"></iconify-icon>
+                            <span>No obligation, no pressure</span>
+                        </li>
+                    </ul>
+
+                    <div class="flex items-end gap-2 mb-6">
+                        <span class="text-4xl font-serif">Free</span>
+                        <span class="text-sm text-[#1A2E22]/60 mb-1">initial call</span>
+                    </div>
+
+                    <a href="tel:6267147400" class="block w-full bg-[#1A2E22] text-white py-3 rounded-full text-sm font-medium hover:bg-opacity-90 transition-all text-center">Call (626) 714-7400</a>
+
+                    <!-- Location -->
+                    <div class="mt-6 text-center">
+                        <p class="text-xs text-[#1A2E22]/50">301 S Fair Oaks Ave #401, Pasadena, CA 91105</p>
+                    </div>
+                </div>
+
+                <!-- Review Snippets under card -->
+                <div class="mt-8 flex justify-between gap-4 text-xs text-white/40 max-w-sm mx-auto">
+                    <div class="flex gap-2 items-center">5.0 Google Rating</div>
+                     <div class="flex gap-2 items-center">10+ Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="bg-[#F3F1EB] pt-24 pb-24">
+        <div class="text-center mb-16 px-4">
+            <span class="border border-[#1A2E22]/20 px-3 py-1 rounded-full text-[10px] uppercase tracking-wide">Patient Stories</span>
+            <h2 class="reveal-text serif-font text-3xl md:text-4xl mt-6 mb-4">Real results from real patients.</h2>
+            <p class="text-[#1A2E22]/60 text-sm">Hear from those who have experienced the INMC difference.</p>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-6">
+
+            <!-- Card 1 -->
+            <div class="bg-white p-6 rounded-2xl border border-[#1A2E22]/5">
+                <div class="flex gap-1 text-[#1A2E22] mb-4 text-xs">
+                    <iconify-icon icon="solar:star-bold"></iconify-icon>
+                    <iconify-icon icon="solar:star-bold"></iconify-icon>
+                    <iconify-icon icon="solar:star-bold"></iconify-icon>
+                    <iconify-icon icon="solar:star-bold"></iconify-icon>
+                    <iconify-icon icon="solar:star-bold"></iconify-icon>
+                </div>
+                <h4 class="font-serif text-lg mb-2">Life-changing care</h4>
+                <p class="text-sm text-[#1A2E22]/70 leading-relaxed mb-6">
+                    "Dr. Santiago changed my life. After years of chronic fatigue, her IV therapy protocol gave me my energy back. I feel like a completely different person."
+                </p>
+                <div class="flex items-center justify-between mt-auto pt-6 border-t border-[#1A2E22]/5">
+                    <div class="flex items-center gap-2">
+                         <span class="font-bold text-xl">5.0</span>
+                         <span class="text-[10px] text-[#1A2E22]/50">Rating on Google</span>
+                    </div>
+                    <iconify-icon icon="logos:google-icon" width="24"></iconify-icon>
+                </div>
+            </div>
+
+            <!-- Card 2 (Feature style) -->
+            <div class="bg-[#1A2E22] rounded-2xl overflow-hidden relative group h-[400px] md:h-auto text-white">
+                <img src="images/hero-left.jpg" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" alt="Naturopathic medicine">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+
+                <div class="absolute bottom-6 left-6 right-6">
+                    <div class="w-10 h-10 bg-white/20 backdrop-blur rounded-full flex items-center justify-center mb-4 cursor-pointer hover:bg-white hover:text-[#1A2E22] transition-colors">
+                        <iconify-icon icon="solar:chat-round-dots-bold" class=""></iconify-icon>
+                    </div>
+                    <p class="font-serif text-xl leading-snug mb-2">"The most comprehensive approach to wellness I've experienced. She actually listens."</p>
+                    <p class="text-xs text-white/70">INMC Patient</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-white p-6 rounded-2xl border border-[#1A2E22]/5 flex flex-col">
+                <div class="mb-4">
+                    <h4 class="font-serif text-lg mb-2">Evidence-based approach</h4>
+                    <p class="text-sm text-[#1A2E22]/70">"I was skeptical about naturopathic medicine but Dr. Santiago's evidence-based approach won me over. She combines the best of both worlds and the results speak for themselves."</p>
+                </div>
+
+                <div class="mt-auto">
+                    <div class="flex gap-2 mb-4 overflow-hidden">
+                        <img src="images/treatment-eboo.jpg" class="w-16 h-16 rounded-lg object-cover" alt="EBOO Treatment">
+                        <img src="images/treatment-iv.jpg" class="w-16 h-16 rounded-lg object-cover" alt="IV Therapy">
+                        <img src="images/treatment-light.jpg" class="w-16 h-16 rounded-lg object-cover" alt="Light Therapy">
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-full bg-[#1A2E22] text-white flex items-center justify-center text-xs font-bold">P</div>
+                        <div class="text-xs">
+                            <div class="font-bold">Verified Patient</div>
+                            <div class="text-[#1A2E22]/50">Pasadena, CA</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="overflow-hidden bg-[#1A2E22] text-[#F3F1EB] pt-32 pb-0 relative">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="grid md:grid-cols-4 gap-12 mb-24">
+                <div class="md:col-span-1">
+                    <p class="text-xs font-bold uppercase tracking-widest mb-6 text-[#F3F1EB]/40">Integrative Medicine</p>
+                    <p class="text-3xl font-serif mb-6 leading-tight tracking-tight">Root-cause healing for the whole person.</p>
+                    <div class="flex gap-4">
+                        <a href="tel:6267147400" class="text-xs font-medium bg-[#F3F1EB] text-[#1A2E22] px-5 py-2.5 rounded-full hover:bg-white transition-colors">Schedule Consultation</a>
+                    </div>
+                </div>
+
+                <div class="md:col-span-1">
+                    <p class="text-xs font-bold uppercase tracking-widest mb-6 text-[#F3F1EB]/40">Contact</p>
+                    <a href="mailto:info@dramaliyasantiago.com" class="block text-lg font-serif mb-2 hover:opacity-70 transition-opacity tracking-tight">info@dramaliyasantiago.com</a>
+                    <p class="text-sm text-[#F3F1EB]/60 mb-2"><a href="tel:6267147400" class="hover:text-white transition-colors">(626) 714-7400</a></p>
+                    <p class="text-sm text-[#F3F1EB]/60 mb-6"><a href="tel:8332693526" class="hover:text-white transition-colors">(833) 269-3526</a></p>
+                    <p class="text-[10px] text-[#F3F1EB]/40 leading-relaxed">301 S Fair Oaks Ave #401<br>Pasadena, CA 91105</p>
+                </div>
+
+                <div class="md:col-span-2 flex flex-col md:flex-row justify-end gap-12 md:gap-24 text-sm font-medium">
+                    <div class="flex flex-col gap-4">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#F3F1EB]/40 mb-2">Services</span>
+                        <a href="#services" class="hover:text-[#F3F1EB]/70 transition-colors">EBOO Ozone Therapy</a>
+                        <a href="#services" class="hover:text-[#F3F1EB]/70 transition-colors">IV Nutrition</a>
+                        <a href="#services" class="hover:text-[#F3F1EB]/70 transition-colors">Exosomes & PRP</a>
+                        <a href="#services" class="hover:text-[#F3F1EB]/70 transition-colors">Natural Oncology</a>
+                    </div>
+                     <div class="flex flex-col gap-4">
+                        <span class="text-xs font-bold uppercase tracking-widest text-[#F3F1EB]/40 mb-2">More</span>
+                        <a href="#philosophy" class="hover:text-[#F3F1EB]/70 transition-colors">Philosophy</a>
+                        <a href="#services" class="hover:text-[#F3F1EB]/70 transition-colors">All Services</a>
+                        <a href="#testimonials" class="hover:text-[#F3F1EB]/70 transition-colors">Testimonials</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Big Text -->
+        <div class="w-full text-center leading-none overflow-hidden border-t border-[#F3F1EB]/5">
+            <h1 class="text-[20vw] leading-[0.75] font-serif text-[#F3F1EB]/5 tracking-tighter select-none pointer-events-none -mb-[0.05em] pt-4 parallax-footer-text">
+                INMC
+            </h1>
+        </div>
+    </footer>
+
+    <!-- GSAP Animations -->
+    <script>
+        document.addEventListener("DOMContentLoaded", (event) => {
+            gsap.registerPlugin(ScrollTrigger);
+
+            // 1. Text Splitter Utility
+            const splitTextElements = document.querySelectorAll(".reveal-text");
+
+            splitTextElements.forEach(element => {
+                const text = element.innerText;
+                const words = text.split(" ");
+                let newHtml = "";
+
+                words.forEach(word => {
+                    newHtml += `<span class="word-wrapper"><span class="word">${word}</span></span> `;
+                });
+
+                element.innerHTML = newHtml;
+            });
+
+            // 2. Reveal Animation
+            const revealElements = document.querySelectorAll(".reveal-text");
+
+            revealElements.forEach(element => {
+                const words = element.querySelectorAll(".word");
+
+                gsap.to(words, {
+                    scrollTrigger: {
+                        trigger: element,
+                        start: "top 85%",
+                        toggleActions: "play none none reverse"
+                    },
+                    y: 0,
+                    duration: 1.2,
+                    ease: "power4.out",
+                    stagger: 0.04
+                });
+            });
+
+            // 3. Parallax Image Effect
+            const parallaxWrappers = document.querySelectorAll(".parallax-wrapper");
+
+            parallaxWrappers.forEach(wrapper => {
+                const img = wrapper.querySelector(".parallax-img");
+                if (img) {
+                    gsap.fromTo(img,
+                        { y: "-10%" },
+                        {
+                            y: "10%",
+                            ease: "none",
+                            scrollTrigger: {
+                                trigger: wrapper,
+                                start: "top bottom",
+                                end: "bottom top",
+                                scrub: true
+                            }
+                        }
+                    );
+                }
+            });
+
+            // 4. Fade Up Miscellaneous Elements
+            gsap.utils.toArray(".fade-up-element").forEach(element => {
+                gsap.to(element, {
+                    opacity: 1,
+                    y: 0,
+                    duration: 1,
+                    ease: "power3.out",
+                    scrollTrigger: {
+                        trigger: element,
+                        start: "top 85%"
+                    }
+                });
+            });
+
+            // 5. Button Reveal
+            gsap.to("#hero-cta", {
+                opacity: 1,
+                y: 0,
+                duration: 1,
+                delay: 1,
+                ease: "power3.out"
+            });
+        });
+    </script>
+</body></html>
